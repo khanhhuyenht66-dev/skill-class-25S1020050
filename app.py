@@ -18,7 +18,12 @@ def dang_ky(ma_lop, ma_sv):
 
 
 def xem_lop():
-    pass
+    tong_tien = 0
+    for item in lop:
+        so_luong = len(item["ds_sv"])
+        print(f"{item['ma']} - {item['ten']}: {so_luong}/{item['si_so']}")
+        tong_tien += so_luong * HOC_PHI
+    return tong_tien
 
 
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
