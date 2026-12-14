@@ -55,4 +55,5 @@ def chuyen_lop(ma_sv, lop_cu, lop_moi):
 if __name__ == "__main__":
     print("Đăng ký lớp kỹ năng")
     print("Đăng ký L01:", dang_ky("L01", "25S1020050"))
+    print("Chuyển lớp L01 -> L02:", chuyen_lop("25S1020050", "L01", "L02"))
     print("Tổng học phí:", xem_lop())
